@@ -1,0 +1,65 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4; /* Light gray background */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh; /* Full height */
+}
+
+.payment-container {
+   
+    padding: 20px;
+    border-radius: 8px;
+    
+    width: 300px; /* Fixed width for form */
+}
+
+h1 {
+    color: #333; /* Dark text color */
+    text-align: center; /* Centered title */
+    margin-bottom: 20px;
+}
+
+label {
+    margin-bottom: 5px;
+    display: block; /* Block display for labels */
+    color: #0d0909; /* Gray text for labels */
+    font-size: 18px;
+}
+
+input[type="text"],
+input[type="password"] {
+    width: 100%; /* Full width */
+    padding: 10px; /* Padding inside inputs */
+    margin-bottom: 15px; /* Space below inputs */
+    border: 1px solid #ddd; /* Light gray border */
+    border-radius: 4px; /* Rounded corners */
+    box-sizing: border-box; /* Include padding in width */
+    transition: border-color 0.3s ease; /* Smooth border transition */
+}
+
+input[type="text"]:focus,
+input[type="password"]:focus {
+    border-color: #007bff; /* Blue border on focus */
+    outline: none; /* Remove outline */
+    box-shadow: 0 0 5px rgba(0, 123, 255, 0.5); /* Add shadow */
+}
+
+input[type="submit"] {
+    background-color: #007bff; /* Blue button background */
+    color: white; /* White text for button */
+    padding: 10px; /* Padding for button */
+    border: none; /* Remove border */
+    border-radius: 4px; /* Rounded corners */
+    cursor: pointer; /* Pointer cursor on hover */
+    width: 100%; /* Full width */
+    font-size: 16px; /* Larger text size */
+    transition: background-color 0.3s ease; /* Smooth background transition */
+}
+
+input[type="submit"]:hover {
+    background-color: #0056b3; /* Darker blue on hover */
+}

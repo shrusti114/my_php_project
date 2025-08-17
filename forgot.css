@@ -1,0 +1,99 @@
+body {
+    margin: 0;
+    padding: 0;
+	font-size:18;
+    font-family: Arial, sans-serif;
+    background-image: url('bg.jpeg');
+	background-color: purple;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 90vh;
+    color: white;
+	 cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.login-container {
+    background-color: rgba(255, 255, 255, 0.9); /* Semi-transparent background */
+    padding: 18px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    width: 250px;
+    text-align: center;
+}
+
+h1 {
+    color: #007bff;
+    margin-bottom: 18px;
+}
+
+label {
+	font-size:14;
+    display: block;
+    margin: 10px 0 5px;
+    text-align: left;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="phone"],
+input[type="password"] {
+    width: 100%;
+    padding: 9px;
+    margin-bottom: 15px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+button {
+    width: 80%;
+    padding: 10px;
+    border: none;
+    border-radius: 6px;
+    background-color: bule;
+    color: red;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+input:focus {
+    border-color: #007bff;
+    outline: none;
+    box-shadow: 0 0 5px rgba(0, 123, 255, 0.5);
+}
+button:focus {
+    outline: none;
+    box-shadow: 0 0 5px rgba(0, 123, 255, 0.5);
+}
+.links p {
+    margin: 10px 0;
+	 text-align: right;
+	 
+}
+
+.links a {
+	margin:20px;
+    color: #007bff;
+    text-decoration: none;
+	 text-align:right;
+}
+
+.links a:hover {
+    text-decoration: underline;
+	 text-align: right;
+}
+          input[type="password"] {
+            width: 100%;
+            padding: 9px;
+			margin-bottom:15px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+        }
+
+       

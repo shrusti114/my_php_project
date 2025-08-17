@@ -1,0 +1,83 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4; /* Light gray background */
+    color: #333; /* Dark text for contrast */
+    margin: 0;
+    padding: 0;
+}
+
+.navbar {
+    background-color: #333; /* Dark background for navbar */
+    overflow: hidden; /* Clear floats */
+}
+
+.navbar a {
+    float: left; /* Align links to the left */
+    display: block; /* Display links as blocks */
+    color: white; /* White text color */
+    text-align: center; /* Centered text */
+    padding: 14px 16px; /* Padding for links */
+    text-decoration: none; /* No underline */
+}
+
+.navbar a:hover {
+    background-color: #575757; /* Darker background on hover */
+}
+
+.container {
+    max-width: 1000px; /* Max width for the content */
+    margin: 20px auto; /* Centered with margin */
+    padding: 20px; /* Padding for the container */
+    background-color: white; /* White background for content */
+    border-radius: 8px; /* Rounded corners */
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); /* Subtle shadow */
+}
+
+h1 {
+    text-align: center; /* Centered headline */
+    color: #2980b9; /* Cool blue for the title */
+}
+
+table {
+    width: 100%; /* Full width */
+    border-collapse: collapse; /* Collapse borders */
+    margin-top: 20px; /* Margin on top */
+}
+
+th, td {
+    padding: 12px; /* Padding for cells */
+    text-align: left; /* Left-align text */
+    border-bottom: 1px solid #ddd; /* Bottom border for rows */
+}
+
+th {
+    background-color: #2980b9; /* Blue header */
+    color: white; /* White text color */
+}
+
+tr:hover {
+    background-color: #ecf0f1; /* Light hover effect */
+}
+
+td {
+    font-size: 14px; /* Font size for table data */
+}
+
+input[type="submit"] {
+    background-color: #2980b9; /* Submit button color */
+    color: white; /* Text color */
+    padding: 10px 15px; /* Padding for the button */
+    border: none; /* No border */
+    border-radius: 4px; /* Rounded corners */
+    cursor: pointer; /* Pointer cursor on hover */
+    font-size: 16px; /* Font size */
+    transition: background-color 0.3s ease; /* Transition effect */
+}
+
+input[type="submit"]:hover {
+    background-color: #3498db; /* Lighter blue on hover */
+}
+
+input[type="submit"]:active {
+    background-color: #2980b9; /* Darker blue on click */
+}

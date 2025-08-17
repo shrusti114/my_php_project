@@ -1,0 +1,111 @@
+/* General Body Styles */
+body {
+    background-color: #D5B59A; /* Sandy Beige */
+    font-family: 'Arial', sans-serif;
+    color: #333333; /* Charcoal Gray */
+    margin: 0;
+    padding: 20px;
+}
+
+/* Container for the invoice */
+.invoice-container {
+    background-color: #F0EAD6; /* Light beige for the invoice background */
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(82, 68, 68, 0.2);
+    max-width: 800px; /* Max width for the invoice */
+    margin: auto; /* Center the container */
+}
+
+/* Invoice Header */
+.invoice-header {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.invoice-header h1 {
+    color: #001f3f; /* Navy Blue */
+    margin: 0;
+}
+
+/* Invoice Details */
+.invoice-details {
+    margin-bottom: 30px;
+}
+
+.invoice-details p {
+    margin: 5px 0;
+}
+
+/* Invoice Table Styles */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px; /* Space below the table */
+}
+
+th {
+    background-color: #C72C3B; /* Crimson Red */
+    color: #FFFFFF; /* White text for contrast */
+    padding: 12px;
+}
+
+td {
+    background-color: #F8F9FA; /* Light gray for table cells */
+    padding: 12px;
+    border: 1px solid #ddd; /* Light gray border */
+    text-align: left; /* Left-align text */
+}
+
+/* Total Amount Section */
+.total-amount {
+    font-size: 1.5em;
+    font-weight: bold;
+    color: #800020; /* Burgundy for the total amount */
+    margin-top: 20px;
+}
+
+/* Footer Styles */
+.footer {
+    text-align: center;
+    margin-top: 30px;
+}
+
+.footer p {
+    font-size: 0.9em;
+    color: #666666; /* Light gray for footer text */
+}
+
+/* Button Styles */
+.button {
+    background-color: #2E8B57; /* Forest Green */
+    color: #FFFFFF; /* White text */
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    text-decoration: none; /* Remove underline for links */
+}
+
+.button:hover {
+    background-color: #333333; /* Charcoal Gray for hover effect */
+}
+/* Button Styles */
+.link {
+    background-color: transparent; /* No background color */
+    color: #007BFF; /* Link color */
+    border: none; /* No border */
+    padding: 5px 10px; /* Padding to increase clickable area */
+    text-decoration: underline; /* Underline text to mimic link style */
+    font-size: 1em; /* Font size */
+    cursor: pointer; /* Pointer cursor on hover */
+    transition: color 0.3s ease; /* Transition for color change */
+    border: 1;
+}
+
+/* Hover Effect */
+.link:hover {
+    color: #0056b3; /* Darker shade of blue on hover */
+    text-decoration: none; /* Remove underline on hover */
+}
+

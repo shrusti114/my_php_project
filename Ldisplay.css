@@ -1,0 +1,101 @@
+body {
+    font-family: Arial, sans-serif; /* Use a clean font */
+    background-color:white; /* Light gray background */
+    color: #0e0707; /* Dark text for contrast */
+    margin: 0;
+    padding: 0;
+}
+
+h1 {
+    text-align: center;
+    padding: 20px;
+    color: #2980b9; /* Cool blue for the title */
+    margin-bottom: 30px;
+}
+
+.container {
+    max-width: 1000px; /* Limit the width of the container */
+    margin: 0 auto; /* Center the container */
+    padding: 20px;
+   
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); /* Subtle shadow for depth */
+    border-radius: 8px; /* Rounded corners */
+}
+
+table {
+    width: 100%; /* Full width for better responsiveness */
+    border-collapse: collapse; /* Remove double borders */
+    margin-bottom: 20px; /* Space below the table */
+}
+
+th, td {
+    padding: 12px; /* Cell padding */
+    text-align: left; /* Align text to the left */
+    border-bottom: 1px solid #bdc3c7; /* Light gray border */
+}
+
+th {
+    background-color: #3ca8eb; /* Blue header */
+    color: rgb(12, 5, 5); /* White text for headers */
+    font-size: 16px; /* Larger font size for headers */
+}
+
+tr:hover {
+    background-color: #ecf0f1; /* Light hover effect for rows */
+}
+
+td {
+    font-size: 14px; /* Standard font size for table data */
+}
+
+/* Button Styles */
+a.delete-btn {
+    color: #e74c3c; /* Red for delete buttons */
+    font-weight: bold; /* Bold text */
+    text-decoration: none; /* Remove underline */
+    border: 1px solid #e74c3c; /* Red border */
+    padding: 5px 10px; /* Padding for buttons */
+    border-radius: 4px; /* Rounded corners for buttons */
+    transition: background-color 0.3s ease; /* Smooth background change */
+}
+
+a.delete-btn:hover {
+    background-color: #c0392b; /* Darker red on hover */
+    color: white; /* White text on hover */
+}
+
+a.delete-btn:active {
+    background-color: #e74c3c; /* Original color on click */
+    color: white; /* White text on click */
+}
+
+/* Navigation Bar */
+.navbar {
+    background-color: #333; /* Dark background for navbar */
+    overflow: hidden; /* Clear floats */
+}
+
+.navbar a {
+    float: left; /* Align links to the left */
+    display: block; /* Block display for links */
+    color: white; /* White text for links */
+    text-align: center; /* Center text */
+    padding: 16px 24px; /* Padding for links */
+    text-decoration: none; /* Remove underline */
+}
+
+.navbar a:hover {
+    background-color: #ddd; /* Light background on hover */
+    color: black; /* Black text on hover */
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+    table {
+        width: 100%; /* Full width on smaller screens */
+    }
+    
+    h1 {
+        font-size: 24px; /* Adjust title size for smaller screens */
+    }
+}

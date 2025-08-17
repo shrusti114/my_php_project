@@ -1,0 +1,57 @@
+/* General styles */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4; /* Light gray background */
+    margin: 0;
+    padding: 20px;
+}
+
+/* Heading styles */
+h1 {
+    text-align: center;
+    color: #2980b9; /* Cool blue for the title */
+}
+
+/* Navbar styles */
+.navbar {
+    background-color: #333; /* Dark background for navbar */
+    overflow: hidden; /* Clear floats */
+    margin-bottom: 20px; /* Space below navbar */
+}
+
+.navbar a {
+    float: left; /* Align links to the left */
+    display: block; /* Display links as blocks */
+    color: white; /* White text color */
+    text-align: center; /* Centered text */
+    padding: 14px 16px; /* Padding for links */
+    text-decoration: none; /* No underline */
+}
+
+.navbar a:hover {
+    background-color: #575757; /* Darker background on hover */
+}
+
+/* Table styles */
+table {
+    width: 100%;
+    border-collapse: collapse; /* Collapse borders */
+    margin-top: 20px; /* Space above table */
+    background-color: white; /* White background for table */
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); /* Subtle shadow */
+}
+
+th, td {
+    padding: 10px; /* Padding for cells */
+    text-align: left; /* Align text to the left */
+    border-bottom: 1px solid #ddd; /* Bottom border for rows */
+}
+
+th {
+    background-color: #2980b9; /* Blue header */
+    color: white; /* White text color */
+}
+
+tr:hover {
+    background-color: #ecf0f1; /* Light gray hover effect */
+}

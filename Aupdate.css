@@ -1,0 +1,130 @@
+/* Global Body Styles */
+body {
+    font-family: Arial, sans-serif; /* Font for the body */
+    background-color: #f4f4f4; /* Light gray background */
+    color: #333; /* Dark text for contrast */
+    margin: 0;
+    padding: 0;
+}
+
+/* Header Styles */
+h1 {
+    text-align: center;
+    padding: 20px;
+    color: #2980b9; /* Cool blue for the title */
+    margin-bottom: 30px;
+}
+
+/* Form Container */
+.container {
+    max-width: 800px; /* Set a max width for the container */
+    margin: 0 auto; /* Center the container */
+    padding: 20px; /* Padding for the container */
+    background-color: #ffffff; /* White background for the form */
+    border-radius: 8px; /* Rounded corners */
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1); /* Subtle shadow for depth */
+}
+
+/* Form Styles */
+form {
+    display: flex;
+    flex-direction: column; /* Stacks elements vertically */
+}
+
+/* Input Field Styles */
+input[type="text"],
+input[type="email"],
+input[type="number"] {
+    width: 25%; /* Full width inputs */
+    padding: 10px; /* Padding for inputs */
+    margin-bottom: 15px; /* Space between inputs */
+    border: 1px solid #ccc; /* Light grey border */
+    border-radius: 4px; /* Slightly rounded corners */
+    font-size: 16px; /* Font size for inputs */
+}
+
+/* Button Styles */
+button[type="submit"] {
+    background-color: #2980b9; /* Blue background */
+    color: white; /* White text on button */
+    padding: 10px 15px; /* Padding for button */
+    border: none; /* No border */
+    border-radius: 4px; /* Rounded corners */
+    cursor: pointer; /* Pointer cursor on hover */
+    font-size: 18px; /* Font size */
+    width: 25%; /* Full width button */
+}
+
+button[type="submit"]:hover {
+    background-color: #1a5276; /* Darker blue on hover */
+}
+
+/* Table Styles for Results */
+table {
+    width: 85%; /* Full width of the container */
+    margin-top: 20px; /* Space above the table */
+    border-collapse: collapse; /* No space between borders */
+    background-color: #ffffff; /* White table background */
+    align-items:center ;
+}
+
+th, td {
+    padding: 12px; /* Padding for table cells */
+    text-align: left;
+    border-bottom: 1px solid #bdc3c7; /* Light gray lines */
+}
+
+th {
+    background-color: #2980b9; /* Blue header */
+    color: white; /* White text for headers */
+    font-size: 16px; /* Font size for headers */
+}
+
+tr:hover {
+    background-color: #ecf0f1; /* Light hover effect */
+}
+
+/* Action Button Styles */
+a.action-btn {
+    color: #e74c3c; /* Red action button */
+    font-weight: bold;
+    text-decoration: none;
+    border: 1px solid #e74c3c; /* Red border */
+    padding: 5px 10px; /* Padding for action buttons */
+    border-radius: 4px; /* Rounded corners */
+    transition: background-color 0.3s ease; /* Smooth transition */
+}
+
+a.action-btn:hover {
+    background-color: #c0392b; /* Darker red on hover */
+    color: white; /* White text on hover */
+}
+
+/* Navigation Bar Styles */
+.navbar {
+    background-color: #333; /* Dark background */
+    overflow: hidden; /* Clear floats */
+}
+
+.navbar a {
+    float: left; /* Aligns items to the left */
+    display: block; /* Makes links behave like block elements */
+    color: white; /* White text */
+    text-align: center; /* Centered text */
+    padding: 16px 24px; /* Padding for links */
+    text-decoration: none; /* Removes underline */
+}
+
+.navbar a:hover {
+    background-color: #ddd; /* Light gray on hover */
+    color: black; /* Dark text on hover */
+}
+
+/* Media Queries for Responsiveness */
+@media (max-width: 600px) {
+    .navbar a {
+        float: none; /* Stacks links vertically */
+        display: block; /* Makes links take full width */
+    
+    }
+}

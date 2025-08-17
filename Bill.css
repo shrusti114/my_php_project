@@ -1,0 +1,80 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-size: 16px; /* Font size with unit */
+    font-family: Arial, sans-serif;
+    background-image: url('bg.jpeg'); /* Ensure this image exists */
+    background-color: purple; /* Fallback background color */
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh; /* Full height for the background */
+    color: white;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    backdrop-filter: blur(10px);
+}
+
+.generate-bill-container {
+    background-color: rgba(255, 255, 255, 0.9); /* Semi-transparent background */
+    padding: 20px; /* Increased padding for better spacing */
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    width: 100px; /* Adjusted width for the container */
+    text-align: center;
+}
+
+h2 {
+    color: #007bff; /* Header color */
+    margin-bottom: 20px; /* Spacing below the header */
+}
+
+label {
+    font-size: 14px; /* Font size with unit */
+    display: block;
+    margin: 10px 0 5px;
+    text-align: left; /* Left-aligned for better readability */
+}
+
+input[type="text"],
+input[type="number"],
+input[type="submit"] {
+    width: 50%;
+    padding: 10px; /* Increased padding for better touch targets */
+    margin-bottom: 15px;
+    border: 1px solid #ddd; /* Light border for inputs */
+    border-radius: 4px; /* Rounded corners */
+}
+
+input[type="submit"] {
+    background-color: #007bff; /* Submit button background color */
+    color: white; /* Button text color */
+    font-size: 16px; /* Font size with unit */
+    cursor: pointer; /* Pointer cursor on hover */
+    transition: background-color 0.3s; /* Transition for hover effect */
+}
+
+input[type="submit"]:hover {
+    background-color: #0056b3; /* Darker shade on hover */
+}
+
+input:focus {
+    border-color: #007bff; /* Border color on focus */
+    outline: none; /* Remove default outline */
+    box-shadow: 0 0 5px rgba(0, 123, 255, 0.5); /* Shadow effect */
+}
+
+.links {
+    margin-top: 15px; /* Spacing above the links section */
+}
+
+.links a {
+    color: #007bff; /* Link color */
+    text-decoration: none; /* No underline */
+}
+
+.links a:hover {
+    text-decoration: underline; /* Underline on hover */
+}

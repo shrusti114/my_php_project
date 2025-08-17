@@ -1,0 +1,98 @@
+/* General Styles */
+body {
+    font-family: Arial, sans-serif;
+
+    margin: 0;
+    padding: 20px;
+}
+
+h1 {
+    text-align: center;
+    color: #28c4ef; /* Black for the title */
+}
+
+/* Navbar Styles */
+.navbar {
+    background-color: #333; /* Dark background for navbar */
+    overflow: hidden; /* Clear floats */
+    margin-bottom: 20px; /* Space below navbar */
+}
+
+.navbar a {
+    float: left; /* Align links to the left */
+    display: block; /* Display links as blocks */
+    color: white; /* White text color */
+    text-align: center; /* Centered text */
+    padding: 14px 16px; /* Padding for links */
+    text-decoration: none; /* No underline */
+}
+
+.navbar a:hover {
+    background-color: #575757; /* Darker background on hover */
+}
+
+/* Form Container Styles */
+.generate-bill-container {
+    max-width: 500px; /* Limit form width */
+    margin: 0 auto; /* Center the form */
+   
+    padding: 20px;
+    border-radius: 8px; /* Rounded corners */
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); /* Subtle shadow */
+}
+
+/* Form Input Styles */
+label {
+    display: block; /* Block display for labels */
+    margin-bottom: 5px; /* Space below labels */
+    color: #000000; /* Black text for labels */
+    font-size: 18px;
+}
+
+input[type="text"],
+input[type="number"],
+input[type="date"] {
+    width: 100%; /* Full width for inputs */
+    padding: 10px; /* Padding for inputs */
+    margin-bottom: 15px; /* Space below inputs */
+    border: 1px solid #000000; /* Black border */
+    border-radius: 4px; /* Rounded corners */
+    box-sizing: border-box; /* Include padding and border in element's total width and height */
+}
+
+input[type="text"]:focus,
+input[type="number"]:focus,
+input[type="date"]:focus {
+    border-color: #000000; /* Change border color on focus */
+    outline: none; /* Remove default outline */
+}
+
+/* Submit Button Styles */
+input[type="submit"] {
+    width: 100%; /* Full width for button */
+    padding: 10px; /* Padding for button */
+    background-color: #ea1414; /* Black button color */
+    color: white; /* White text color */
+    border: none; /* No border */
+    border-radius: 4px; /* Rounded corners */
+    cursor: pointer; /* Pointer cursor on hover */
+    transition: background-color 0.3s; /* Transition for hover effect */
+}
+
+input[type="submit"]:hover {
+    background-color: #29d90e; /* Darker button color on hover */
+}
+
+/* Responsive Styles */
+@media (max-width: 600px) {
+    .generate-bill-container {
+        padding: 15px; /* Less padding on smaller screens */
+    }
+    
+    input[type="text"],
+    input[type="number"],
+    input[type="date"],
+    input[type="submit"] {
+        padding: 8px; /* Less padding on inputs and button */
+    }
+}

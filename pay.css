@@ -1,0 +1,97 @@
+/* Reset default browser styles */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* Body styles */
+body {
+    font-family: 'Georgia', serif; /* Classic font */
+    background-color: #f8f8f8; /* Light gray background */
+    color: #333; /* Dark gray text color */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh; /* Full height of viewport */
+}
+
+/* Payment container styles */
+.payment-container {
+    background-color: #fff; /* White background for the form */
+    border-radius: 8px; /* Rounded corners */
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1); /* Subtle shadow */
+    padding: 30px; /* Inner spacing */
+    width: 400px; /* Set width of the form */
+    text-align: center; /* Centered text */
+}
+
+/* Heading styles */
+h1 {
+    font-size: 28px; /* Larger heading size */
+    color: #2c3e50; /* Dark blue for the heading */
+    margin-bottom: 20px; /* Space below the heading */
+}
+
+/* Label styles */
+label {
+    font-size: 18px; /* Size of label text */
+    margin-bottom: 5px; /* Space below labels */
+    display: block; /* Block display for labels */
+    text-align: left; /* Align labels to the left */
+    color: #34495e; /* Darker shade for labels */
+}
+
+/* Input styles */
+input[type="text"],
+input[type="email"],
+input[type="password"] {
+    width: 100%; /* Full width of the container */
+    padding: 12px; /* Padding inside inputs */
+    margin-bottom: 15px; /* Space below inputs */
+    border: 1px solid #ccc; /* Light gray border */
+    border-radius: 4px; /* Slightly rounded corners */
+    font-size: 16px; /* Font size for inputs */
+    transition: border-color 0.3s; /* Transition effect */
+}
+
+/* Input focus styles */
+input[type="text"]:focus,
+input[type="email"]:focus,
+input[type="password"]:focus {
+    border-color: #007bff; /* Change border color on focus */
+    outline: none; /* Remove outline */
+}
+
+/* Submit button styles */
+input[type="submit"] {
+    background-color: #007bff; /* Blue background for button */
+    color: white; /* White text color */
+    padding: 15px; /* Padding inside the button */
+    border: none; /* Remove border */
+    border-radius: 5px; /* Rounded corners */
+    font-size: 18px; /* Font size for button */
+    cursor: pointer; /* Pointer cursor on hover */
+    transition: background-color 0.3s; /* Transition effect */
+}
+
+/* Submit button hover styles */
+input[type="submit"]:hover {
+    background-color: #0056b3; /* Darker shade on hover */
+}
+
+/* Responsive styles */
+@media (max-width: 480px) {
+    .payment-container {
+        width: 90%; /* Full width on smaller screens */
+        padding: 20px; /* Less padding on smaller screens */
+    }
+
+    h1 {
+        font-size: 24px; /* Smaller heading on mobile */
+    }
+
+    label {
+        font-size: 16px; /* Smaller labels on mobile */
+    }
+}
